@@ -1,0 +1,28 @@
+id: functions
+title: Functions
+summary: '`def` binds a name to reusable code. A function without `return` returns None. Default
+  argument values are evaluated once, at definition time — a mutable default is shared across
+  every call.'
+prerequisites:
+- control-flow
+resources:
+- Python tutorial §4.8 (docs.python.org)
+questions:
+- id: functions-return
+  kind: mcq
+  prompt: A function body with no `return` statement returns…
+  choices:
+    a: '0'
+    b: None
+    c: the last expression evaluated
+  answer: b
+  explanation: Falling off the end of a function returns None, implicitly.
+- id: functions-default
+  kind: mcq
+  prompt: 'With `def f(x, xs=[]): xs.append(x); return xs` — calling f(1) then f(2) gives…'
+  choices:
+    a: '[2]'
+    b: '[1, 2]'
+    c: a syntax error
+  answer: b
+  explanation: The default list is created once at def time and shared across calls.

@@ -1,0 +1,29 @@
+id: bfs
+title: Breadth-first search
+summary: Explore level by level with a FIFO queue, marking vertices visited as they are enqueued.
+  In an unweighted graph, the first time BFS reaches a vertex is via a shortest path (fewest
+  edges). O(V+E).
+prerequisites:
+- graphs-repr
+- lists
+resources:
+- visualgo.net/en/dfsbfs
+questions:
+- id: bfs-structure
+  kind: mcq
+  prompt: BFS is driven by…
+  choices:
+    a: a stack
+    b: a FIFO queue
+    c: a priority queue
+  answer: b
+  explanation: First discovered, first explored — that's what makes it level-by-level.
+- id: bfs-shortest
+  kind: mcq
+  prompt: 'Fewest-edges path in an unweighted graph: which traversal guarantees it?'
+  choices:
+    a: DFS
+    b: BFS
+    c: either one
+  answer: b
+  explanation: BFS reaches every vertex at its minimum distance level; DFS can wander.

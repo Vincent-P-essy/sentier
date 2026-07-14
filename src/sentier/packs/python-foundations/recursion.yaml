@@ -1,0 +1,36 @@
+id: recursion
+title: Recursion
+summary: A function that calls itself needs a base case and progress toward it; otherwise
+  the call stack overflows. Each call gets its own frame. Any recursion can be rewritten as
+  iteration with an explicit stack — which is exactly how iterative DFS works.
+prerequisites:
+- functions
+resources:
+- Think Python, ch. 5–6
+questions:
+- id: recursion-base
+  kind: mcq
+  prompt: What happens when a recursive function has no reachable base case?
+  choices:
+    a: it loops forever using constant memory
+    b: it raises RecursionError when the stack fills
+    c: it returns None
+  answer: b
+  explanation: Every call adds a stack frame; Python stops around a depth of 1000.
+- id: recursion-calls
+  kind: mcq
+  prompt: With `fact(n) = n * fact(n-1)` and `fact(0) = 1`, how many calls does `fact(3)`
+    make in total (including itself)?
+  choices:
+    a: '3'
+    b: '4'
+    c: '6'
+  answer: b
+  explanation: 'fact(3) → fact(2) → fact(1) → fact(0): four frames.'
+- id: recursion-stack
+  kind: short
+  prompt: To convert recursion into iteration, you typically manage an explicit… (one word)
+  accept:
+  - stack
+  - a stack
+  explanation: The call stack is what recursion gives you for free; iteration keeps its own.

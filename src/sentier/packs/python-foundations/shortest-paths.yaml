@@ -1,0 +1,29 @@
+id: shortest-paths
+title: Weighted shortest paths
+summary: When edges have weights, BFS is no longer enough. Dijkstra grows the set of settled
+  vertices using a min-priority queue — correct only with non-negative weights, O((V+E) log
+  V). Negative edges call for Bellman-Ford.
+prerequisites:
+- bfs
+- complexity
+resources:
+- visualgo.net/en/sssp
+questions:
+- id: dijkstra-negative
+  kind: mcq
+  prompt: Dijkstra's algorithm stops being correct when the graph has…
+  choices:
+    a: cycles
+    b: negative edge weights
+    c: disconnected parts
+  answer: b
+  explanation: A settled vertex could later be improved through a negative edge.
+- id: dijkstra-structure
+  kind: mcq
+  prompt: Dijkstra repeatedly extracts the closest unsettled vertex using…
+  choices:
+    a: a FIFO queue
+    b: a min-priority queue (heap)
+    c: a stack
+  answer: b
+  explanation: The next vertex to settle is always the one with the smallest tentative distance.

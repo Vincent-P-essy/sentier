@@ -1,0 +1,28 @@
+id: lists
+title: Lists
+summary: Ordered, mutable sequences. Indexing and slicing (`xs[1:3]` excludes the stop index),
+  `append` is amortised O(1) but `insert(0, x)` shifts every element — O(n). Comprehensions
+  build lists from loops in one expression.
+prerequisites:
+- variables
+resources:
+- Python tutorial §5.1 (docs.python.org)
+questions:
+- id: lists-slice
+  kind: mcq
+  prompt: For `nums = [10, 20, 30, 40]`, what is `nums[1:3]`?
+  choices:
+    a: '[20, 30]'
+    b: '[20, 30, 40]'
+    c: '[10, 20]'
+  answer: a
+  explanation: Slices start at the first index and exclude the stop index.
+- id: lists-insert-cost
+  kind: mcq
+  prompt: On a list of n items, `insert(0, x)` costs…
+  choices:
+    a: O(1)
+    b: O(n)
+    c: O(log n)
+  answer: b
+  explanation: Everything after position 0 must shift one slot to the right.

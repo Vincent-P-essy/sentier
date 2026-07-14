@@ -1,0 +1,30 @@
+id: graphs-repr
+title: Graph representation
+summary: A graph is vertices plus edges, directed or not. An adjacency list — `dict[node,
+  list[neighbour]]` — stores O(V+E) and wins for sparse graphs; an adjacency matrix stores
+  O(V²) but answers 'is there an edge?' in O(1). In an undirected adjacency list, each edge
+  appears in both endpoints' lists.
+prerequisites:
+- dicts
+- lists
+resources:
+- visualgo.net/en/graphds
+questions:
+- id: graphs-sparse
+  kind: mcq
+  prompt: Best representation for a sparse graph (few edges per vertex)?
+  choices:
+    a: adjacency matrix
+    b: adjacency list
+    c: a sorted edge array
+  answer: b
+  explanation: O(V+E) memory instead of O(V²), and you iterate real neighbours only.
+- id: graphs-undirected
+  kind: mcq
+  prompt: In an undirected adjacency list, the edge (u, v) appears…
+  choices:
+    a: once, under whichever vertex is smaller
+    b: in both u's and v's neighbour lists
+    c: only in a separate edge table
+  answer: b
+  explanation: Both directions must be walkable, so both lists carry the edge.

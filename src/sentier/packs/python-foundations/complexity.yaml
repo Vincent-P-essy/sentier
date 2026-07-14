@@ -1,0 +1,28 @@
+id: complexity
+title: Complexity basics
+summary: 'Big-O describes how cost grows with input size, constants dropped: O(1), O(log n),
+  O(n), O(n log n), O(n²). Nested loops multiply; halving the search space each step is logarithmic.'
+prerequisites:
+- functions
+- lists
+resources:
+- CLRS ch. 3 (or any big-O primer)
+questions:
+- id: complexity-nested
+  kind: mcq
+  prompt: Two nested loops, each over all n items, is…
+  choices:
+    a: O(n)
+    b: O(n²)
+    c: O(2n)
+  answer: b
+  explanation: 'n iterations of n iterations each: n × n.'
+- id: complexity-binary
+  kind: mcq
+  prompt: Binary search on a sorted array of n items is…
+  choices:
+    a: O(1)
+    b: O(log n)
+    c: O(n)
+  answer: b
+  explanation: Each comparison halves the remaining range.

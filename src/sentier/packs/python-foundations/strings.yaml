@@ -1,0 +1,28 @@
+id: strings
+title: Strings
+summary: 'Strings are immutable sequences of characters: every method returns a new string.
+  Slicing works like on lists; `split`/`join` convert to and from lists; f-strings interpolate
+  values.'
+prerequisites:
+- variables
+resources:
+- str methods reference (docs.python.org)
+questions:
+- id: strings-immutable
+  kind: mcq
+  prompt: After `s = "abc"` and `s.upper()`, what is `s`?
+  choices:
+    a: '"ABC" — modified in place'
+    b: '"abc" — unchanged'
+    c: an error
+  answer: b
+  explanation: Strings are immutable; `upper()` returns a new string you must keep.
+- id: strings-split
+  kind: short
+  prompt: Which string method turns "a,b,c" into ["a", "b", "c"]?
+  accept:
+  - split
+  - .split
+  - split(',')
+  - str.split
+  explanation: '`"a,b,c".split(",")` cuts on the separator and returns the pieces.'

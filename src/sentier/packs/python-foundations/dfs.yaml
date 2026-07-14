@@ -1,0 +1,38 @@
+id: dfs
+title: Depth-first search
+summary: Go as deep as possible before backtracking — recursion, or an explicit stack. A visited
+  set is what prevents infinite loops on cycles. O(V+E) on an adjacency list. DFS underlies
+  cycle detection, topological sort and connected components.
+prerequisites:
+- graphs-repr
+- recursion
+resources:
+- visualgo.net/en/dfsbfs
+questions:
+- id: dfs-visited
+  kind: mcq
+  prompt: Running DFS on a graph with cycles but no visited set causes…
+  choices:
+    a: a wrong visiting order
+    b: infinite recursion / an endless loop
+    c: some vertices to be skipped
+  answer: b
+  explanation: Nothing stops the walk from re-entering a cycle forever.
+- id: dfs-iterative
+  kind: mcq
+  prompt: Iterative DFS replaces the recursion with…
+  choices:
+    a: a FIFO queue
+    b: a stack
+    c: a min-heap
+  answer: b
+  explanation: Last discovered, first explored — exactly a stack's discipline.
+- id: dfs-complexity
+  kind: mcq
+  prompt: DFS over an adjacency list visits everything in…
+  choices:
+    a: O(V + E)
+    b: O(V²) always
+    c: O(E log V)
+  answer: a
+  explanation: Each vertex is expanded once and each edge examined a constant number of times.

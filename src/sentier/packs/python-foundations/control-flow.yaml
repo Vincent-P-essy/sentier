@@ -1,0 +1,28 @@
+id: control-flow
+title: Control flow
+summary: '`if`/`elif`/`else` selects exactly one branch. `while` repeats while its condition
+  holds; `for` iterates over a sequence. `break` exits the innermost loop, `continue` jumps
+  to its next iteration.'
+prerequisites:
+- variables
+resources:
+- Python tutorial §4 (docs.python.org)
+questions:
+- id: control-break
+  kind: mcq
+  prompt: Inside two nested loops, what does `break` do?
+  choices:
+    a: exits every enclosing loop
+    b: exits only the innermost loop
+    c: skips to the next iteration
+  answer: b
+  explanation: '`break` only leaves the loop it appears in; outer loops keep going.'
+- id: control-range
+  kind: mcq
+  prompt: 'What does `for i in range(3): print(i)` print?'
+  choices:
+    a: 1 2 3
+    b: 0 1 2
+    c: 0 1 2 3
+  answer: b
+  explanation: '`range(3)` yields 0, 1, 2 — the stop value is excluded.'

@@ -1,0 +1,28 @@
+id: dicts
+title: Dictionaries
+summary: 'Hash maps from keys to values: average O(1) lookup, insertion-ordered iteration,
+  keys must be hashable (immutable). `d.get(k)` returns None instead of raising when the key
+  is missing.'
+prerequisites:
+- lists
+resources:
+- Python tutorial §5.5 (docs.python.org)
+questions:
+- id: dicts-get
+  kind: mcq
+  prompt: What does `d.get("missing")` return when the key is absent?
+  choices:
+    a: it raises KeyError
+    b: None
+    c: 'False'
+  answer: b
+  explanation: '`get` is the non-raising lookup; pass a second argument for a default.'
+- id: dicts-keys
+  kind: mcq
+  prompt: Which of these can be a dict key?
+  choices:
+    a: a list
+    b: a tuple of ints
+    c: another dict
+  answer: b
+  explanation: 'Keys must be hashable: immutable values like tuples of immutables.'

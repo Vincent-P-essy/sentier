@@ -1,0 +1,29 @@
+id: trees
+title: Trees
+summary: 'Hierarchies of nodes: one root, leaves at the bottom, no cycles. Binary trees have
+  at most two children; traversals (pre/in/post-order) are natural recursions. In a binary
+  search tree, in-order traversal visits keys in sorted order.'
+prerequisites:
+- recursion
+- lists
+resources:
+- visualgo.net/en/bst
+questions:
+- id: trees-inorder
+  kind: mcq
+  prompt: In-order traversal of a binary search tree visits keys…
+  choices:
+    a: in sorted order
+    b: in reverse-sorted order
+    c: level by level
+  answer: a
+  explanation: Left subtree < node < right subtree, recursively — that's sorted.
+- id: trees-max-nodes
+  kind: mcq
+  prompt: A binary tree of height h (root at height 0) has at most…
+  choices:
+    a: 2^h nodes
+    b: 2^(h+1) − 1 nodes
+    c: h² nodes
+  answer: b
+  explanation: 'Each full level doubles: 1 + 2 + 4 + … + 2^h = 2^(h+1) − 1.'

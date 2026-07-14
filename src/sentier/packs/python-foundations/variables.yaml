@@ -1,0 +1,27 @@
+id: variables
+title: Variables and binding
+summary: A variable is a name bound to a value. Assignment rebinds the name; it never copies
+  the value. Two names can point at the same object, so mutating through one is visible through
+  the other — the difference between rebinding and mutation is where most early bugs live.
+prerequisites: []
+resources:
+- Python tutorial §3 (docs.python.org)
+questions:
+- id: variables-alias
+  kind: mcq
+  prompt: After `a = [1, 2]`, `b = a`, `b.append(3)` — what is `len(a)`?
+  choices:
+    a: '2'
+    b: '3'
+    c: it raises an error
+  answer: b
+  explanation: '`b = a` binds a second name to the same list; there is only one list.'
+- id: variables-rebind
+  kind: mcq
+  prompt: After `x = 5`, `y = x`, `x = 10` — what is `y`?
+  choices:
+    a: '10'
+    b: '5'
+    c: undefined
+  answer: b
+  explanation: '`y = x` copied the binding to 5; rebinding `x` later doesn''t touch `y`.'

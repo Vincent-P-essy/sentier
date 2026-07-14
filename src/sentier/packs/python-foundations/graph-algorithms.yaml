@@ -1,0 +1,30 @@
+id: graph-algorithms
+title: Choosing graph algorithms
+summary: 'The capstone skill: matching problems to traversals. Reachability, ordering and
+  cycle questions → DFS (topological sort). Fewest edges → BFS. Cheapest path with non-negative
+  weights → Dijkstra. The representation you learned earlier decides the constants.'
+prerequisites:
+- dfs
+- bfs
+resources:
+- CLRS ch. 22–24
+questions:
+- id: choose-metro
+  kind: mcq
+  prompt: Fewest métro stops between two stations, all hops equal — reach for…
+  choices:
+    a: DFS
+    b: BFS
+    c: Dijkstra
+  answer: b
+  explanation: Unweighted fewest-edges is exactly BFS's guarantee; Dijkstra also works but
+    is overkill.
+- id: choose-prereq
+  kind: mcq
+  prompt: Ordering university courses so prerequisites always come first is…
+  choices:
+    a: a topological sort (DFS-based)
+    b: a BFS from any course
+    c: an in-order traversal
+  answer: a
+  explanation: Prerequisite edges form a DAG; topological order is its linearisation.

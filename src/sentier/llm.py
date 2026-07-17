@@ -13,12 +13,14 @@ from __future__ import annotations
 
 import json
 from collections.abc import Callable
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 
 from pydantic import ValidationError
 
 from sentier.content import Concept, Question, validate_question
 from sentier.errors import ContentError, GenerationError
+
+UTC = timezone.utc
 
 DEFAULT_MODEL = "claude-opus-4-8"
 

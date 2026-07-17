@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "An adaptive learning-path engine: state a goal, it plans the prerequisite trail through a knowledge graph, probes what you actually know, and re-routes around the gaps."
 readme = "README.md"
 license = { text = "MIT" }
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 authors = [{ name = "Vincent Plessy", email = "vincent.plessy12@gmail.com" }]
 keywords = ["education", "learning", "knowledge-graph", "spaced-repetition", "adaptive"]
 classifiers = [
@@ -16,6 +16,7 @@ classifiers = [
   "Environment :: Console",
   "Intended Audience :: Education",
   "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
@@ -50,14 +51,14 @@ packages = ["src/sentier"]
 
 [tool.ruff]
 line-length = 100
-target-version = "py311"
+target-version = "py310"
 src = ["src", "tests"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "N", "UP", "B", "C4", "SIM", "RET", "RUF"]
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.10"
 strict = true
 files = ["src/sentier"]
 

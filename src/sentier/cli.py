@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 import click
@@ -17,6 +17,8 @@ from sentier.errors import GenerationError, SentierError
 from sentier.llm import generate_question
 from sentier.planner import build_plan
 from sentier.state import LearnerStore
+
+UTC = timezone.utc
 
 _DEFAULT_PACK = BUILTIN_PACKS / "python-foundations"
 _DEFAULT_STATE = Path("state/learners.sqlite3")

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterator
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -12,6 +12,8 @@ import yaml
 
 from sentier.content import BUILTIN_PACKS, ContentPack
 from sentier.state import LearnerStore
+
+UTC = timezone.utc
 
 NOW = datetime(2026, 7, 14, 12, 0, tzinfo=UTC)
 BUILTIN = BUILTIN_PACKS / "python-foundations"

@@ -16,6 +16,12 @@ those three parts, built small and testable: the graph is YAML you can
 review, the mastery math fits in one line, and the "adaptivity" is an
 emergent property you can watch in a unit test — not a black box.
 
+## Execution preview
+
+![sentier execution](docs/screenshots/execution.png)
+
+Local execution of `sentier plan bfs`. The input and output shown come from the repository example or test fixtures. [Verification](docs/verification.md).
+
 ## The five-minute demo (real output)
 
 Ask for the trail to a goal — every step carries its *why*:

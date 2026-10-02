@@ -1,0 +1,13 @@
+$ sentier plan bfs
+                      trail to bfs · 5 step(s)                       
+┏━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┓
+┃ # ┃ concept               ┃ why it's on the trail       ┃ mastery ┃
+┡━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩
+│ 1 │ Variables and binding │ prerequisite of lists       │    0.00 │
+│ 2 │ Lists                 │ prerequisite of bfs         │    0.00 │
+│ 3 │ Dictionaries          │ prerequisite of graphs-repr │    0.00 │
+│ 4 │ Graph representation  │ prerequisite of bfs         │    0.00 │
+│ 5 │ Breadth-first search  │ the goal                    │    0.00 │
+└───┴───────────────────────┴─────────────────────────────┴─────────┘
+
+Exit: 0

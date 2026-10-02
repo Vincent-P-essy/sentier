@@ -1,0 +1,7 @@
+[
+  {
+    "command": "sentier plan bfs",
+    "exit": 0,
+    "output": "                      trail to bfs · 5 step(s)                       \n┏━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━┓\n┃ # ┃ concept               ┃ why it's on the trail       ┃ mastery ┃\n┡━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━┩\n│ 1 │ Variables and binding │ prerequisite of lists       │    0.00 │\n│ 2 │ Lists                 │ prerequisite of bfs         │    0.00 │\n│ 3 │ Dictionaries          │ prerequisite of graphs-repr │    0.00 │\n│ 4 │ Graph representation  │ prerequisite of bfs         │    0.00 │\n│ 5 │ Breadth-first search  │ the goal                    │    0.00 │\n└───┴───────────────────────┴─────────────────────────────┴─────────┘\n"
+  }
+]
